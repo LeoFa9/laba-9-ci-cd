@@ -4,6 +4,7 @@
 """
 
 # комментарий в самом начале файла для проверки воркфлоу
+# второй комментарий для нового коммита
 
 import pytest
 from src.calculator import Calculator
