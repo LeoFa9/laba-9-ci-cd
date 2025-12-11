@@ -3,6 +3,8 @@
 Использует pytest для организации и запуска тестов.
 """
 
+# комментарий в самом начале файла для проверки воркфлоу
+
 import pytest
 from src.calculator import Calculator
 
